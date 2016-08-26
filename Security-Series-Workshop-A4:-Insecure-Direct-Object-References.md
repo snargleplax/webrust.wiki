@@ -32,15 +32,15 @@ cargo run
 
 # Exercise
 
-See [`README.md`](https://github.com/snargleplax/webrust/blob/owasp-a4/README.md) for app documentation.
-
 Discover and exploit an insecure direct object reference security vulnerability.
 
 **BONUS:** Fix it.
 
+See target system [`README.md`](https://github.com/snargleplax/webrust/blob/owasp-a4/README.md).
+
 # Tools
 
-_TODO some resources will be provided to facilitate the exercise._
+_TODO: some resources will be provided to facilitate the exercise._
 
 # Teardown
 
