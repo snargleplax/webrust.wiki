@@ -40,7 +40,7 @@ Discover and exploit an insecure direct object reference security vulnerability.
 
 # Tools
 
-TODO some resources will be provided to facilitate the exercise.
+_TODO some resources will be provided to facilitate the exercise._
 
 # Teardown
 
