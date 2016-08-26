@@ -19,6 +19,7 @@ Make sure you have Docker running.
 ```
 # Clone this repo
 git clone git@github.com:snargleplax/webrust
+cd webrust
 
 # Check out the branch for this workshop
 git checkout owasp-a4
