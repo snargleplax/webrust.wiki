@@ -26,7 +26,7 @@ git checkout owasp-a4
 # Create and run the database
 make create && make start
 
-# Run the web server
+# Run the web server (cargo is the Rust build tool)
 cargo run
 ```
 
@@ -38,14 +38,15 @@ Discover and exploit an insecure direct object reference security vulnerability.
 
 **BONUS:** Fix it.
 
+# Tools
+
+TODO some resources will be provided to facilitate the exercise.
+
 # Teardown
 
 When you're done, decommission the workshop environment:
 
 ```
-# Stop the web server
-make stop
-
-# Tear down the DB
-make remove
+# Stop and tear down the DB
+make stop && make remove
 ```
