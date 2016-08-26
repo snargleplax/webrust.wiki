@@ -23,11 +23,11 @@ git clone git@github.com:snargleplax/webrust
 # Check out the branch for this workshop
 git checkout owasp-a4
 
-# Create the database
-make create
+# Create and run the database
+make create && make start
 
 # Run the web server
-make start
+cargo run
 ```
 
 # Exercise
