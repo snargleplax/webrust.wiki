@@ -36,6 +36,8 @@ See [`README.md`](https://github.com/snargleplax/webrust/blob/owasp-a4/README.md
 
 Discover and exploit an insecure direct object reference security vulnerability.
 
+**BONUS:** Fix it.
+
 # Teardown
 
 When you're done, decommission the workshop environment:
