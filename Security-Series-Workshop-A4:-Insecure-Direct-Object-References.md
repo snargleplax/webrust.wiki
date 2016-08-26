@@ -1,12 +1,10 @@
-# Security Series Workshop A4: Insecure Direct Object References
-
-## Vulnerability overview
+# Vulnerability overview
 
 [OWASP Top 10 2013 Item A4: Insecure Direct Object References](https://www.owasp.org/index.php/Top_10_2013-A4-Insecure_Direct_Object_References)
 
-## Setup
+# Setup
 
-### Install Rust
+## Install Rust
 
 ```
 curl -sSf https://static.rust-lang.org/rustup.sh | sh
@@ -14,7 +12,7 @@ curl -sSf https://static.rust-lang.org/rustup.sh | sh
 
 Password will be required during install.
 
-### Clone and run the demo
+## Clone and run the demo
 
 Make sure you have Docker running.
 
@@ -32,13 +30,13 @@ make create
 make start
 ```
 
-## Exercise
+# Exercise
 
-See the project README.md (on the `owasp-a4` branch) for app documentation.
+See [`README.md`](https://github.com/snargleplax/webrust/blob/owasp-a4/README.md) for app documentation.
 
 Discover and exploit an insecure direct object reference security vulnerability.
 
-## Teardown
+# Teardown
 
 When you're done, decommission the workshop environment:
 
