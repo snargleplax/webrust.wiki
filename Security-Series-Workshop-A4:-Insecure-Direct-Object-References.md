@@ -6,11 +6,23 @@
 
 ## Install Rust
 
+Run this command to launch [`rustup`](https://www.rustup.rs/), the [Rust](https://www.rust-lang.org/en-US/) installer.
+
 ```
-curl -sSf https://static.rust-lang.org/rustup.sh | sh
+curl https://sh.rustup.rs -sSf | sh
 ```
 
-Password will be required during install.
+You will see these options:
+
+```
+1) Proceed with installation (default)
+2) Customize installation
+3) Cancel installation
+```
+
+Choose option 2 for a customized installation.  We need the `nightly` toolchain, so choose that; for the other prompts, just hit enter to keep the defaults.  When it shows you the options again, choose 1 to install (even though it incorrectly still says `(default)`, it should install the nightly).
+
+Note that by default it will add `$HOME/.cargo/bin` to your `PATH` by modifying `$HOME/.profile`; feel free to adjust this after the fact if it doesn't suit you (or tell it to skip it and do it yourself how you want).
 
 ## Clone and run the demo
 
